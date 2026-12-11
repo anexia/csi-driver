@@ -136,6 +136,8 @@ spec:
     spec:
       hostNetwork: true # required for nfs mounts to work without nolock option (access to hosts rpc-statd)
       serviceAccountName: csi-driver-anexia-node
+      tolerations:
+        - operator: Exists # node plugin must run on every node that mounts volumes, regardless of taints
       containers:
         - name: csi-driver-anexia
           image: anx-cr.io/anexia/csi-driver:0.4.1
