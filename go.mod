@@ -13,7 +13,7 @@ require (
 	go.anx.io/go-anxcloud v0.14.6
 	golang.org/x/sys v0.51.0
 	google.golang.org/grpc v1.85.0
-	k8s.io/api v0.37.3
+	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.3
 	k8s.io/klog/v2 v2.140.0
