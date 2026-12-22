@@ -9,7 +9,7 @@ require (
 	github.com/golang/mock v1.6.0
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.47.0
 	go.anx.io/go-anxcloud v0.14.6
 	golang.org/x/sys v0.51.0
 	google.golang.org/grpc v1.86.0
